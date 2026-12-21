@@ -15,7 +15,7 @@ Q: Why is the code not open source?<br>
 A: I would like to keep the source code private for now. If this mod becomes more famous, I will release the code to the public.
 
 Q: Why does it take so long for an update?<br>
-A: If an update takes longer, I might be busy with personal stuff, school, or something else. Please note that I am a student working on this, and I do not always have the time to do so.
+A: If an update takes longer, I might be busy with personal stuff, school, or something else. Please note that I am a student working on this, and I do not always have the time to do so. I will keep updating this project, and you can expect updates anytime, unless I explicitly archived the project (which probably isn't going to happen in a while)
 
 Q: How do I know you won't take down my fan-made project?<br>
 A: The takedown clause states that I can remove any modification of this mod when I want, however, It will only be enforced when I suspect a heavy misuse.
