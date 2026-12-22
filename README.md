@@ -12,7 +12,7 @@ If you want others to be able to help you, be as clear as possible. Titles like 
 
 ## FAQ
 Q: Why is the code not open source?<br>
-A: I would like to keep the source code private for now. If this mod becomes more famous, I will release the code to the public.
+A: I would like to keep the source code private for now. If this mod becomes more publicly known, I will release the code to the public.
 
 Q: Why does it take so long for an update?<br>
 A: If an update takes longer, I might be busy with personal stuff, school, or something else. Please note that I am a student working on this, and I do not always have the time to do so. I will keep updating this project, and you can expect updates anytime, unless I explicitly archived the project (which probably isn't going to happen in a while)
